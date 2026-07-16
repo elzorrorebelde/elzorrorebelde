@@ -6,8 +6,8 @@ My name is Jorge and I like to build things, I start more projects than usually 
 
 These are my profiles:
 
-- [Gitlab](https://gitlab.com/shackra)
-- [Github](https://github.com/shackra)
+- [GitLab](https://gitlab.com/shackra)
+- [GitHub](https://github.com/elzorrorebelde)
 
 most of my personal projects exist in Gitlab so please check there if you are curious about what I'm working right now.
 
